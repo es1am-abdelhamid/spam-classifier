@@ -19,7 +19,6 @@ It also includes a **Streamlit app** to make the classifier interactive.
 | `svm_model.pkl` | The trained **SVM model** used for predictions. |
 | `tfidf_vectorizer.pkl` | The **TF-IDF vectorizer** used to transform text data into numerical features. |
 | `spam.csv` | Original dataset used for training the model (spam vs ham). |
-| `data.xlsx` | Optional extra data used in preprocessing or analysis. |
 | `ham.png` / `spam.png` | Example images or visualizations (WordCloud, charts, etc.) |
 
 ##  How to Run the App
