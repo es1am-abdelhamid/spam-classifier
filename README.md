@@ -1,6 +1,6 @@
-# SMS & Email Spam Detectionr
+# SMS & Email Spam Detection
 
-**Author:** Eslam Abdelhamid OR Eslam A.Abd El-Razek  
+**Author:** Eslam A. Abd El-Razek  
 **Author Contact:** eslamelshick@gmail.com 
 
 
@@ -27,17 +27,18 @@ It also includes a **Streamlit app** to make the classifier interactive.
 
 ```bash
 pip install -r requirements.txt
-Run the Streamlit app:
+```
+
+2. Run the Streamlit app:
+
+```bash
 streamlit run spam_app.py
-Open the browser, type a message or email in the input box, and click Predict to see if it is Spam ❌ or Ham ✅.
-📌 Notes
-The spam_app.py file is the main file to run the application via Streamlit.
-The model (svm_model.pkl) and vectorizer (tfidf_vectorizer.pkl) must be in the same folder as the app for it to work correctly.
-The project is trained on a basic spam dataset. For best results with emails from different sources, additional data may improve accuracy.
+```
 
+3. Open the browser, type a message or email in the input box, and click Predict to see if it is Spam ❌ or Ham ✅.
 
+## 📌 Notes
 
-
-
-
-
+- The spam_app.py file is the main file to run the application via Streamlit.
+- The model (svm_model.pkl) and vectorizer (tfidf_vectorizer.pkl) must be in the same folder as the app for it to work correctly.
+- The project is trained on a basic spam dataset. For best results with emails from different sources, additional data may improve accuracy.
